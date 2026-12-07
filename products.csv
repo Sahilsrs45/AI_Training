@@ -1,0 +1,31 @@
+ProductID,ProductName,CategoryID,Price,StockQuantity,SoldQuantity,Brand
+101,Laptop,1,65000,25,40,Dell
+102,Smartphone,1,35000,50,85,Samsung
+103,Headphones,1,2500,100,150,Sony
+104,Smart TV,1,45000,15,30,LG
+105,Tablet,1,28000,35,45,Samsung
+106,Formal Shirt,2,1500,80,120,Peter England
+107,Jeans,2,2200,60,95,Levis
+108,Jacket,2,4500,30,40,Puma
+109,T-Shirt,2,800,150,200,Puma
+110,Office Chair,3,8500,20,35,Godrej
+111,Dining Table,3,25000,10,15,Godrej
+112,Sofa,3,42000,8,12,Urban Ladder
+113,Rice,4,1200,100,180,India Gate
+114,Cooking Oil,4,180,200,350,Fortune
+115,Wheat Flour,4,450,100,220,Aashirvaad
+116,Cricket Bat,5,3500,40,65,SG
+117,Football,5,1200,60,90,Nivia
+118,Dumbbells,5,2500,30,45,Decathlon
+119,Python Book,6,850,50,80,O Reilly
+120,SQL Book,6,950,45,70,Pearson
+121,Shampoo,7,450,100,180,Dove
+122,Face Wash,7,300,80,130,Nivea
+123,Refrigerator,8,42000,15,25,LG
+124,Washing Machine,8,32000,20,35,Samsung
+125,Microwave,8,12000,25,40,LG
+126,Running Shoes,9,4500,50,90,Puma
+127,Formal Shoes,9,3200,40,55,Bata
+128,Sandals,9,1200,70,100,Bata
+129,Notebook,10,120,200,300,Classmate
+130,Pen Set,10,250,150,240,Parker

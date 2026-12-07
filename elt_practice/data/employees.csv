@@ -1,0 +1,6 @@
+emp_id,name,department,salary
+101,John,IT,50000
+102,Mary,HR,45000
+103,,Finance,60000
+104,David,IT,1000
+105,Sam,HR,55000

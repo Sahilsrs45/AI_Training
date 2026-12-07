@@ -1,0 +1,6 @@
+emp_id,name,department,salary,location,bonus,annual_salary,salary_category
+101,John,IT,50000,Pune,5000.0,600000,Normal
+102,Mary,HR,45000,Mumbai,4500.0,540000,Normal
+103,Unknown,Finance,60000,Bangalore,6000.0,720000,High
+104,David,IT,1000,Pune,100.0,12000,Normal
+105,Sam,HR,55000,Mumbai,5500.0,660000,High

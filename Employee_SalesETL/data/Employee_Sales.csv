@@ -1,0 +1,17 @@
+Emp_ID,Name,Email,Department,Joining_Date,Salary,Region,Monthly_Sales
+1001,John Smith,john.smith@email.com,Sales,"2023-01-15",55000,North,125000
+1002,Mary Jones,mary.jones@email.com,Sales,"2022-08-20",62000,South,98000
+1003,David Lee,david.lee@email,Marketing,58000,East,87000
+1004,Sarah Brown,sarah.brown@email.com,Finance,72000,West,65000
+1005,Michael Davis,michael.davis@email.com,HR,2022-04-18,,North,42000
+1006,Emily Wilson,emily.wilson@email.com,Sales,2021-11-03,-5000,South,110000
+1007,Robert Taylor,robert.taylor@email.com,IT,2020-06-25,85000,Central,95000
+1008,Jessica Anderson,jessica.anderson@email.com,Marketing,2023-07-12,67000,East,ABC
+1009,William Thomas,william.thomas@email.com,IT,2021-09-15,92000,West,140000
+1010,Jennifer Martin,jennifer.martin@email.com,Finance,2022-01-08,78000,,88000
+1011,ChristopherJohnsonVeryLongName,chris@email.com,Sales,2022-05-20,60000,North,102000
+1012,Amanda White,amanda.white@email.com,HR,2023-03-10,56000,South,51000
+1013,Kevin Moore,kevin.moore@email.com,IT,2021-10-11,89000,West,120000
+1013,Kevin Moore,kevin.moore@email.com,IT,2021-10-11,89000,West,120000
+1014,Lisa Harris,lisa.harris@email.com,Finance,2022-12-01,73000,East,77000
+1015,Mark Clark,,Sales,2023-04-15,61000,North,99000"
